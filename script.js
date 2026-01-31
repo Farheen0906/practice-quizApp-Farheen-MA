@@ -38,8 +38,7 @@ const nextBtn = document.getElementById("nextBtn");
 //Assigning the current index to 0 to access the first element from the array
 let currentQuestionIndex = 0;
 
-//calling the displayQuestion function to dynamically autopopulate the question from the array
-//displayQuestion();
+
 
 //defining the displayQuestion function
 function  displayQuestion(){
